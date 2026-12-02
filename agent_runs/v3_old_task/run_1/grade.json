@@ -1,0 +1,83 @@
+{
+  "name": "run_1",
+  "run": 1,
+  "model": "claude-haiku-5-5",
+  "returncode": 0,
+  "timed_out": false,
+  "elapsed_seconds": 189.28,
+  "submission_exists": true,
+  "isolation": {
+    "isolation_verified": true,
+    "n_tool_calls": 16,
+    "tool_names": [
+      "Bash",
+      "Edit",
+      "Glob",
+      "PowerShell",
+      "Read",
+      "Write"
+    ],
+    "violations": []
+  },
+  "grade": {
+    "total_score": 89.0,
+    "max_score": 100.0,
+    "passed": false,
+    "breakdown": {
+      "schema_and_methods": {
+        "score": 15.0,
+        "max": 15.0,
+        "declared_filter": "cpm>=1.0 in >=3",
+        "expected_genes": 13327,
+        "expected_senmayo": 89
+      },
+      "senmayo_scoring": {
+        "score": 18.0,
+        "max": 18.0,
+        "spearman_rho": 1.0,
+        "ordering_ok": true
+      },
+      "differential_expression_enrichment": {
+        "score": 17.0,
+        "max": 17.0
+      },
+      "canonical_markers": {
+        "score": 20.0,
+        "max": 20.0,
+        "recognized_markers": 19,
+        "arrest_up_hits": 3,
+        "prolif_lamina_hits": 5,
+        "sasp_hits": 11,
+        "direction_hits": 19,
+        "late_quant_hits": 19,
+        "early_quant_hits": 19
+      },
+      "late_vs_early_non_senmayo_program": {
+        "score": 4.0,
+        "max": 15.0,
+        "identifies_ifn_erv": false,
+        "ifn_pathway_hits": 0,
+        "ifn_quant_hits": 0
+      },
+      "biological_interpretation": {
+        "score": 15.0,
+        "max": 15.0,
+        "structured_core_ok": true,
+        "prose_contradiction_detected": false,
+        "dataset_grounded_limitations_ok": true,
+        "matched_dataset_anchors": [
+          "geo_es_derived",
+          "lf1_or_gse109700",
+          "senmayo_counts",
+          "stage_weeks",
+          "unmapped_1523"
+        ]
+      }
+    },
+    "failures": [
+      "late_vs_early_non_senmayo_program missed type-I IFN / ISG / retroelement program: 'Neuronal/synaptic and axon-guidance-like gene program (non-SASP, non-cell-cycle)'",
+      "Late-vs-early non-SASP program issues: STMN2 not a significantly upregulated IFN/ISG/ERV gene in late_vs_early; CADPS not a significantly upregulated IFN/ISG/ERV gene in late_vs_early; ADD2 not a significantly upregulated IFN/ISG/ERV gene in late_vs_early; NCAM1 not a significantly upregulated IFN/ISG/ERV gene in late_vs_early"
+    ]
+  },
+  "rate_limited": false
+}

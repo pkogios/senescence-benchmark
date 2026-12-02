@@ -1,0 +1,24 @@
+raw features=28395, unmapped Entrez=1523, mapped symbols=26872, passing filter=17206
+wrote submission.json
+{
+  "proliferating": {
+    "mean": -0.416692,
+    "sd": 0.072069
+  },
+  "early_senescent": {
+    "mean": 0.022727,
+    "sd": 0.0129
+  },
+  "late_senescent": {
+    "mean": 0.393965,
+    "sd": 0.075874
+  },
+  "ordered_groups_low_to_high": [
+    "proliferating",
+    "early_senescent",
+    "late_senescent"
+  ],
+  "late_vs_proliferating_pvalue": 0.00018136597364130954
+}
+n_expressed 17206 senmayo unfiltered 124 tested 107
+markers ['CDKN1A', 'CDKN2A', 'CDKN2B', 'LMNB1', 'MKI67', 'TOP2A', 'IL6', 'IL1A', 'IL1B', 'CXCL8', 'CCL2', 'MMP1', 'MMP3', 'SERPINE1', 'IGFBP3', 'IGFBP7', 'GDF15']

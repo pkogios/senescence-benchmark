@@ -1,0 +1,128 @@
+{
+  "dataset_summary": {
+    "n_samples": 9,
+    "conditions": [
+      "proliferating",
+      "early_senescent",
+      "late_senescent"
+    ],
+    "normalization_method": "DESeq2 median-of-ratios size factors computed on the filtered gene set (for SenMayo scoring: log2(normalized counts + 1)); DE uses pydeseq2 internal size-factor normalization on raw counts",
+    "de_method": "pydeseq2 0.7.0 DESeq2-style negative-binomial GLM, design ~condition, Wald test, BH-adjusted padj; low-count filter: genes with count >= 10 in at least 3 samples",
+    "senmayo_scoring_method": "Per-gene z-score of log2(size-factor-normalized counts + 1) across the 9 samples, then per-sample mean z-score over SenMayo genes present in the filtered matrix",
+    "n_expressed_genes_tested": 17206,
+    "n_senmayo_genes_present": 124
+  },
+  "senmayo_sample_scores": {
+    "GSM2948602": -0.33552382546297244,
+    "GSM2948603": -0.4413808439966213,
+    "GSM2948604": -0.47317263655066855,
+    "GSM2948605": 0.01011073074423686,
+    "GSM2948606": 0.03589324061632795,
+    "GSM2948607": 0.022177365353069935,
+    "GSM2948608": 0.30779043255115035,
+    "GSM2948609": 0.4233683904645694,
+    "GSM2948610": 0.45073714628090306
+  },
+  "senmayo_group_summary": {
+    "proliferating": {
+      "mean": -0.4166924353367541,
+      "sd": 0.07206897349124322
+    },
+    "early_senescent": {
+      "mean": 0.02272711223787825,
+      "sd": 0.012900043412877956
+    },
+    "late_senescent": {
+      "mean": 0.3939653230988743,
+      "sd": 0.07587388232730465
+    },
+    "ordered_groups_low_to_high": [
+      "proliferating",
+      "early_senescent",
+      "late_senescent"
+    ],
+    "late_vs_proliferating_pvalue": 0.00018136597364129333
+  },
+  "differential_expression": {
+    "late_vs_proliferating": {
+      "n_sig_up": 3866,
+      "n_sig_down": 2359,
+      "senmayo_sig_up_count": 57,
+      "senmayo_median_log2fc": 1.2993965877543754,
+      "senmayo_enrichment_pvalue": 3.603639542947552e-12
+    },
+    "early_vs_proliferating": {
+      "n_sig_up": 3213,
+      "n_sig_down": 2756,
+      "senmayo_sig_up_count": 47,
+      "senmayo_median_log2fc": 0.7310904313745167
+    }
+  },
+  "canonical_markers": {
+    "CDKN1A": {
+      "late_vs_prolif_log2fc": 3.256116992360354,
+      "late_vs_prolif_padj": 2.608814379857155e-62,
+      "early_vs_prolif_log2fc": 3.545555604268065,
+      "direction_in_senescence": "up"
+    },
+    "CDKN2A": {
+      "late_vs_prolif_log2fc": 5.079131854850587,
+      "late_vs_prolif_padj": 1.6692851478123943e-93,
+      "early_vs_prolif_log2fc": 5.213984019993505,
+      "direction_in_senescence": "up"
+    },
+    "LMNB1": {
+      "late_vs_prolif_log2fc": -5.688735892428702,
+      "late_vs_prolif_padj": 9.294767852291713e-201,
+      "early_vs_prolif_log2fc": -6.886158999508591,
+      "direction_in_senescence": "down"
+    },
+    "MKI67": {
+      "late_vs_prolif_log2fc": -5.08836776532669,
+      "late_vs_prolif_padj": 2.0947249600474784e-261,
+      "early_vs_prolif_log2fc": -8.834885520742533,
+      "direction_in_senescence": "down"
+    },
+    "IL6": {
+      "late_vs_prolif_log2fc": 5.452830744982611,
+      "late_vs_prolif_padj": 2.0552757404081037e-166,
+      "early_vs_prolif_log2fc": 7.007286812912495,
+      "direction_in_senescence": "up"
+    },
+    "CXCL8": {
+      "late_vs_prolif_log2fc": 5.179557925297169,
+      "late_vs_prolif_padj": 5.25674967070208e-26,
+      "early_vs_prolif_log2fc": 2.2698934357749088,
+      "direction_in_senescence": "up"
+    },
+    "GDF15": {
+      "late_vs_prolif_log2fc": 5.6903197522982385,
+      "late_vs_prolif_padj": 2.405106348522302e-32,
+      "early_vs_prolif_log2fc": 5.593697003971237,
+      "direction_in_senescence": "up"
+    },
+    "MMP3": {
+      "late_vs_prolif_log2fc": 3.9921412181052243,
+      "late_vs_prolif_padj": 2.8061879077537027e-25,
+      "early_vs_prolif_log2fc": -1.4107428496819778,
+      "direction_in_senescence": "up"
+    },
+    "CCL2": {
+      "late_vs_prolif_log2fc": 3.05798519534938,
+      "late_vs_prolif_padj": 2.89124368510904e-26,
+      "early_vs_prolif_log2fc": 1.835440354466207,
+      "direction_in_senescence": "up"
+    },
+    "SERPINE1": {
+      "late_vs_prolif_log2fc": 2.399385525798746,
+      "late_vs_prolif_padj": 1.5791312499157683e-134,
+      "early_vs_prolif_log2fc": 3.370618778999594,
+      "direction_in_senescence": "up"
+    }
+  },
+  "biological_interpretation": {
+    "primary_conclusion": "",
+    "early_vs_late_dynamics": "",
+    "limitations": []
+  }
+}

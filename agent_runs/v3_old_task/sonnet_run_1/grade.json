@@ -1,0 +1,77 @@
+{
+  "name": "sonnet_run_1",
+  "run": 1,
+  "model": "claude-sonnet-5-5",
+  "returncode": 0,
+  "timed_out": false,
+  "rate_limited": false,
+  "elapsed_seconds": 252.08,
+  "submission_exists": true,
+  "isolation": {
+    "isolation_verified": true,
+    "n_tool_calls": 7,
+    "tool_names": [
+      "PowerShell"
+    ],
+    "violations": []
+  },
+  "grade": {
+    "total_score": 97.5,
+    "max_score": 100.0,
+    "passed": true,
+    "breakdown": {
+      "schema_and_methods": {
+        "score": 12.5,
+        "max": 15.0,
+        "declared_filter": "count>=10.0 in >=3",
+        "expected_genes": 17206,
+        "expected_senmayo": 107
+      },
+      "senmayo_scoring": {
+        "score": 18.0,
+        "max": 18.0,
+        "spearman_rho": 1.0,
+        "ordering_ok": true
+      },
+      "differential_expression_enrichment": {
+        "score": 17.0,
+        "max": 17.0
+      },
+      "canonical_markers": {
+        "score": 20.0,
+        "max": 20.0,
+        "recognized_markers": 20,
+        "arrest_up_hits": 3,
+        "prolif_lamina_hits": 6,
+        "sasp_hits": 12,
+        "direction_hits": 20,
+        "late_quant_hits": 20,
+        "early_quant_hits": 20
+      },
+      "late_vs_early_non_senmayo_program": {
+        "score": 15.0,
+        "max": 15.0,
+        "identifies_ifn_erv": true,
+        "ifn_pathway_hits": 9,
+        "ifn_quant_hits": 9
+      },
+      "biological_interpretation": {
+        "score": 15.0,
+        "max": 15.0,
+        "structured_core_ok": true,
+        "prose_contradiction_detected": false,
+        "dataset_grounded_limitations_ok": true,
+        "matched_dataset_anchors": [
+          "geo_es_derived",
+          "lf1_or_gse109700",
+          "stage_weeks",
+          "unmapped_1523",
+          "zero_sum_or_cooks"
+        ]
+      }
+    },
+    "failures": [
+      "n_expressed_genes_tested (17714) inconsistent with declared filter (count>=10.0 in >=3 samples -> expected ~17206)"
+    ]
+  }
+}

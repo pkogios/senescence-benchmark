@@ -1,0 +1,307 @@
+{
+  "dataset_summary": {
+    "n_samples": 9,
+    "conditions": [
+      "proliferating",
+      "early_senescent",
+      "late_senescent"
+    ],
+    "normalization_method": "DESeq2 median-of-ratios size factors (pydeseq2 0.7.0) on raw featureCounts; log2(normalized+1) for scoring",
+    "de_method": "pydeseq2 0.7.0 DESeq2-style negative-binomial GLM, design ~condition, Wald test, Benjamini-Hochberg padj; no LFC shrinkage (unshrunk log2FC reported); low-count filter CPM>=1 in >=3 samples",
+    "low_count_filter": {
+      "metric": "cpm",
+      "min_value": 1.0,
+      "min_samples": 3
+    },
+    "de_padj_threshold": 0.05,
+    "de_abs_log2fc_threshold": 1.0,
+    "senmayo_scoring_method": "Per-gene z-score across the 9 samples of log2(size-factor-normalized counts+1) for SenMayo genes passing the expression filter; sample score = mean z-score across those genes",
+    "n_expressed_genes_tested": 13457,
+    "n_senmayo_genes_unfiltered": 124,
+    "n_senmayo_genes_tested": 89
+  },
+  "senmayo_sample_scores": {
+    "GSM2948602": -0.4028727232413207,
+    "GSM2948603": -0.511579503453094,
+    "GSM2948604": -0.5142910650111985,
+    "GSM2948605": 0.03502009185335833,
+    "GSM2948606": 0.04850868185335675,
+    "GSM2948607": 0.03830809066136927,
+    "GSM2948608": 0.35303920953150514,
+    "GSM2948609": 0.46361478322506056,
+    "GSM2948610": 0.49025243458096196
+  },
+  "senmayo_group_summary": {
+    "proliferating": {
+      "mean": -0.476247763901871,
+      "sd": 0.06355911095566011
+    },
+    "early_senescent": {
+      "mean": 0.04061228812269478,
+      "sd": 0.00703331426161227
+    },
+    "late_senescent": {
+      "mean": 0.4356354757791759,
+      "sd": 0.0727598688562708
+    },
+    "ordered_groups_low_to_high": [
+      "proliferating",
+      "early_senescent",
+      "late_senescent"
+    ],
+    "late_vs_proliferating_pvalue": 9.263753671969099e-05
+  },
+  "differential_expression": {
+    "late_vs_proliferating": {
+      "n_sig_up": 2683,
+      "n_sig_down": 1885,
+      "senmayo_sig_up_count": 49,
+      "senmayo_median_log2fc": 1.3804167552996802,
+      "senmayo_enrichment_pvalue": 1.610427451102022e-13
+    },
+    "early_vs_proliferating": {
+      "n_sig_up": 2439,
+      "n_sig_down": 2114,
+      "senmayo_sig_up_count": 42,
+      "senmayo_median_log2fc": 0.7971091784898303
+    },
+    "late_vs_early": {
+      "n_sig_up": 1350,
+      "n_sig_down": 353
+    }
+  },
+  "canonical_markers": {
+    "CDKN1A": {
+      "late_vs_prolif_log2fc": 3.3362100380052855,
+      "late_vs_prolif_padj": 3.1237975402124124e-67,
+      "early_vs_prolif_log2fc": 3.5573346117513682,
+      "direction_in_senescence": "up"
+    },
+    "CDKN2A": {
+      "late_vs_prolif_log2fc": 5.159060196016858,
+      "late_vs_prolif_padj": 9.346466301333902e-95,
+      "early_vs_prolif_log2fc": 5.2258480963021725,
+      "direction_in_senescence": "up"
+    },
+    "CDKN2B": {
+      "late_vs_prolif_log2fc": 5.449632112583741,
+      "late_vs_prolif_padj": 1.1228324323955553e-127,
+      "early_vs_prolif_log2fc": 6.267115087267834,
+      "direction_in_senescence": "up"
+    },
+    "TP53": {
+      "late_vs_prolif_log2fc": -0.11586941036417733,
+      "late_vs_prolif_padj": 0.3513381192164179,
+      "early_vs_prolif_log2fc": 1.081460023659609,
+      "direction_in_senescence": "stage_dependent"
+    },
+    "GDF15": {
+      "late_vs_prolif_log2fc": 5.7716109320747035,
+      "late_vs_prolif_padj": 2.975234947686957e-33,
+      "early_vs_prolif_log2fc": 5.606367357915958,
+      "direction_in_senescence": "up"
+    },
+    "MKI67": {
+      "late_vs_prolif_log2fc": -5.0096692181516,
+      "late_vs_prolif_padj": 9.354277171703774e-283,
+      "early_vs_prolif_log2fc": -8.82240557100262,
+      "direction_in_senescence": "down"
+    },
+    "TOP2A": {
+      "late_vs_prolif_log2fc": -4.809317037454296,
+      "late_vs_prolif_padj": 4.2583740817672284e-266,
+      "early_vs_prolif_log2fc": -7.702305889649963,
+      "direction_in_senescence": "down"
+    },
+    "CCNB1": {
+      "late_vs_prolif_log2fc": -4.513025729844139,
+      "late_vs_prolif_padj": 2.0136880198306958e-296,
+      "early_vs_prolif_log2fc": -5.5593123638333894,
+      "direction_in_senescence": "down"
+    },
+    "LMNB1": {
+      "late_vs_prolif_log2fc": -5.609980106891113,
+      "late_vs_prolif_padj": 4.074379135377024e-205,
+      "early_vs_prolif_log2fc": -6.873600178517816,
+      "direction_in_senescence": "down"
+    },
+    "LMNB2": {
+      "late_vs_prolif_log2fc": -2.78057674513347,
+      "late_vs_prolif_padj": 1.8264927267648214e-30,
+      "early_vs_prolif_log2fc": -2.5169992570870465,
+      "direction_in_senescence": "down"
+    },
+    "HMGB2": {
+      "late_vs_prolif_log2fc": -4.66221060166235,
+      "late_vs_prolif_padj": 9.635502271411328e-162,
+      "early_vs_prolif_log2fc": -5.246355151954367,
+      "direction_in_senescence": "down"
+    },
+    "IL6": {
+      "late_vs_prolif_log2fc": 5.531300803885307,
+      "late_vs_prolif_padj": 4.583387013412985e-179,
+      "early_vs_prolif_log2fc": 7.019591187920879,
+      "direction_in_senescence": "up"
+    },
+    "IL1A": {
+      "late_vs_prolif_log2fc": 7.216226274345182,
+      "late_vs_prolif_padj": 5.841911256467274e-159,
+      "early_vs_prolif_log2fc": 6.536222158836689,
+      "direction_in_senescence": "up"
+    },
+    "IL1B": {
+      "late_vs_prolif_log2fc": 7.017642410209127,
+      "late_vs_prolif_padj": 1.1187579667011006e-54,
+      "early_vs_prolif_log2fc": 4.737962259840917,
+      "direction_in_senescence": "up"
+    },
+    "CXCL8": {
+      "late_vs_prolif_log2fc": 5.258439127382141,
+      "late_vs_prolif_padj": 3.570174179564367e-27,
+      "early_vs_prolif_log2fc": 2.2839447725393973,
+      "direction_in_senescence": "up"
+    },
+    "MMP1": {
+      "late_vs_prolif_log2fc": 1.8146457254698218,
+      "late_vs_prolif_padj": 3.1236779725752573e-18,
+      "early_vs_prolif_log2fc": -2.125538625757818,
+      "direction_in_senescence": "stage_dependent"
+    },
+    "MMP3": {
+      "late_vs_prolif_log2fc": 4.073298359322533,
+      "late_vs_prolif_padj": 9.573911163241383e-23,
+      "early_vs_prolif_log2fc": -1.3977794443325051,
+      "direction_in_senescence": "stage_dependent"
+    },
+    "SERPINE1": {
+      "late_vs_prolif_log2fc": 2.4786290985353396,
+      "late_vs_prolif_padj": 1.952548437220719e-169,
+      "early_vs_prolif_log2fc": 3.3823539609871776,
+      "direction_in_senescence": "up"
+    },
+    "IGFBP7": {
+      "late_vs_prolif_log2fc": 3.6781908352008847,
+      "late_vs_prolif_padj": 6.299109519395822e-239,
+      "early_vs_prolif_log2fc": 3.9820556692690863,
+      "direction_in_senescence": "up"
+    },
+    "ICAM1": {
+      "late_vs_prolif_log2fc": 5.261439126371458,
+      "late_vs_prolif_padj": 5.080462348422467e-298,
+      "early_vs_prolif_log2fc": 5.823152515992657,
+      "direction_in_senescence": "up"
+    }
+  },
+  "late_vs_early_non_senmayo_program": {
+    "dominant_program_name": "Neuronal / synaptic-vesicle and axon-guidance gene de-repression",
+    "biological_interpretation": "Beyond SenMayo and cell-cycle genes, late (16-week) senescent fibroblasts specifically up-regulate a large neuronal/synaptic gene set (STMN2, CADPS/CADPS2, SCG2, NCAM1, CHL1, SCN2B, RELN, NTNG1, SYNDIG1) relative to early (8-week) senescence, where these genes are flat or repressed. This is a late, progressive transcriptional state change consistent with chromatin de-repression and loss of fibroblast identity, rather than a SASP program; SASP re-escalation (IL1B, CXCL8, MMP1, MMP3, SPP1) occurs in parallel and is captured by the SASP markers.",
+    "representative_genes": [
+      {
+        "gene": "STMN2",
+        "late_vs_early_log2fc": 9.839847095374791,
+        "late_vs_early_padj": 4.796856459730339e-13,
+        "early_vs_prolif_log2fc": -3.810364123053399
+      },
+      {
+        "gene": "CADPS",
+        "late_vs_early_log2fc": 8.905895217090434,
+        "late_vs_early_padj": 3.3592370829668334e-17,
+        "early_vs_prolif_log2fc": -0.4443919768603138
+      },
+      {
+        "gene": "CHL1",
+        "late_vs_early_log2fc": 7.731706489766865,
+        "late_vs_early_padj": 1.387226727134962e-38,
+        "early_vs_prolif_log2fc": -8.172799508738867
+      },
+      {
+        "gene": "SCG2",
+        "late_vs_early_log2fc": 6.452788468214505,
+        "late_vs_early_padj": 7.940005452428129e-41,
+        "early_vs_prolif_log2fc": -0.3074697164062865
+      },
+      {
+        "gene": "CADPS2",
+        "late_vs_early_log2fc": 6.165995860824144,
+        "late_vs_early_padj": 3.631548332554676e-15,
+        "early_vs_prolif_log2fc": -1.7677426085135524
+      },
+      {
+        "gene": "NCAM1",
+        "late_vs_early_log2fc": 5.491158205848791,
+        "late_vs_early_padj": 1.7964825806598704e-21,
+        "early_vs_prolif_log2fc": -1.497115372009125
+      },
+      {
+        "gene": "SCN2B",
+        "late_vs_early_log2fc": 5.64508423715558,
+        "late_vs_early_padj": 1.4079513621866524e-24,
+        "early_vs_prolif_log2fc": -3.440017861513839
+      },
+      {
+        "gene": "RELN",
+        "late_vs_early_log2fc": 5.111144321277046,
+        "late_vs_early_padj": 2.2903262364376783e-71,
+        "early_vs_prolif_log2fc": -3.9885014347642587
+      },
+      {
+        "gene": "NTNG1",
+        "late_vs_early_log2fc": 5.416793774256253,
+        "late_vs_early_padj": 1.803300159181822e-15,
+        "early_vs_prolif_log2fc": -2.408721172925313
+      },
+      {
+        "gene": "SYNDIG1",
+        "late_vs_early_log2fc": 5.54480867425668,
+        "late_vs_early_padj": 7.682924760236364e-25,
+        "early_vs_prolif_log2fc": 2.863393722895327
+      }
+    ]
+  },
+  "biological_interpretation": {
+    "structured_findings": {
+      "senmayo_elevated_in_senescence": true,
+      "early_senescent_cell_cycle_arrested": true,
+      "early_arrest_up_genes": [
+        "CDKN1A",
+        "CDKN2A",
+        "CDKN2B",
+        "TP53"
+      ],
+      "early_repressed_prolif_lamina_genes": [
+        "MKI67",
+        "TOP2A",
+        "CCNB1",
+        "LMNB1",
+        "LMNB2",
+        "HMGB2"
+      ],
+      "early_peaking_sasp_genes": [
+        "IL6",
+        "SERPINE1",
+        "IGFBP7",
+        "ICAM1"
+      ],
+      "late_escalating_sasp_genes": [
+        "IL1B",
+        "CXCL8",
+        "MMP1",
+        "MMP3",
+        "SPP1"
+      ]
+    },
+    "dataset_specific_audit": {
+      "unmapped_entrez_count": 1523,
+      "geo_cell_type_metadata_string": "ES-derived lung fibroblast cells"
+    },
+    "primary_conclusion": "SenMayo score rises from proliferating (mean -0.48) to early senescent (0.04) to late senescent (0.44; Welch p=9.3e-05 late vs proliferating), and SenMayo genes are over-represented among late-up genes (hypergeometric p=1.6e-13). Early senescence is marked by p21/p16/p15 induction and repression of proliferation and lamina genes with a transient IL6/SERPINE1/ICAM1 SASP peak; late senescence shows re-escalation of inflammatory and MMP SASP genes (IL1B, CXCL8, MMP1, MMP3) plus a neuronal/synaptic gene de-repression program not seen early.",
+    "stage_comparison": "Early senescence (8 wk) is dominated by cell-cycle arrest and a strong, transient SASP peak (IL6, SERPINE1, ICAM1, IGFBP7 maximal early and reduced late). Late senescence (16 wk) retains arrest (CDKN2A/CDKN1A stable) but shows a second wave of inflammatory and MMP SASP genes (IL1B, CXCL8, MMP1, MMP3, SPP1) and a neuronal/synaptic gene program, with cell-cycle and lamina genes (LMNB1, HMGB2, MKI67) partially rebounding relative to early but still below proliferating levels.",
+    "limitations": [
+      "Only n=3 biological replicates per state from a single fibroblast line (LF1); power for DE and per-gene inference is limited and LFC estimates are unshrunk.",
+      "Early and late states are defined by culture duration (8 vs 16 weeks of serial passaging), so time-in-culture, passage number and cumulative population doublings are confounded with senescence stage; no time-matched or stimulus-induced controls are available.",
+      "1523 of 28395 featureCounts Entrez IDs have no HGNC symbol, and only 89 of the 124 SenMayo genes pass the CPM filter; gene-level calls depend on the Entrez-to-symbol mapping and the low-count filter.",
+      "Sample-level SenMayo scores are mean within-dataset z-scores over 9 samples, so they are relative rather than absolute and depend on gene-set composition; the group test is a Welch t-test on n=3 vs n=3 scores.",
+      "Bulk RNA-seq averages heterogeneous senescent subpopulations and cannot separate cell-autonomous SASP from paracrine or compositional effects; the neuronal-gene signal may reflect chromatin de-repression but is not validated here."
+    ]
+  }
+}

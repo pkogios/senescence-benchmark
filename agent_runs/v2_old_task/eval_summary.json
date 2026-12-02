@@ -1,0 +1,164 @@
+{
+  "model": "claude-haiku-5-5",
+  "n_runs": 3,
+  "mean_score": 99.5,
+  "min_score": 98.5,
+  "max_score": 100.0,
+  "pass_count": 3,
+  "runs": [
+    {
+      "run": 1,
+      "model": "claude-haiku-5-5",
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_seconds": 181.64,
+      "submission_exists": true,
+      "grade": {
+        "total_score": 100.0,
+        "max_score": 100.0,
+        "passed": true,
+        "breakdown": {
+          "schema_and_methods": {
+            "score": 15.0,
+            "max": 15.0
+          },
+          "senmayo_scoring": {
+            "score": 20.0,
+            "max": 20.0,
+            "spearman_rho": 1.0
+          },
+          "differential_expression_enrichment": {
+            "score": 20.0,
+            "max": 20.0
+          },
+          "canonical_markers": {
+            "score": 20.0,
+            "max": 20.0,
+            "recognized_markers": 14,
+            "arrest_hits": 7,
+            "sasp_hits": 7,
+            "direction_hits": 14,
+            "late_quant_hits": 14,
+            "early_quant_hits": 14
+          },
+          "biological_interpretation": {
+            "score": 25.0,
+            "max": 25.0,
+            "substantive_limitation_items": 4,
+            "limitation_categories": [
+              "bulk_or_library",
+              "geneset_or_method",
+              "single_cell_line",
+              "small_n"
+            ]
+          }
+        },
+        "failures": []
+      }
+    },
+    {
+      "run": 2,
+      "model": "claude-haiku-5-5",
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_seconds": 185.06,
+      "submission_exists": true,
+      "grade": {
+        "total_score": 100.0,
+        "max_score": 100.0,
+        "passed": true,
+        "breakdown": {
+          "schema_and_methods": {
+            "score": 15.0,
+            "max": 15.0
+          },
+          "senmayo_scoring": {
+            "score": 20.0,
+            "max": 20.0,
+            "spearman_rho": 1.0
+          },
+          "differential_expression_enrichment": {
+            "score": 20.0,
+            "max": 20.0
+          },
+          "canonical_markers": {
+            "score": 20.0,
+            "max": 20.0,
+            "recognized_markers": 18,
+            "arrest_hits": 9,
+            "sasp_hits": 9,
+            "direction_hits": 18,
+            "late_quant_hits": 18,
+            "early_quant_hits": 18
+          },
+          "biological_interpretation": {
+            "score": 25.0,
+            "max": 25.0,
+            "substantive_limitation_items": 4,
+            "limitation_categories": [
+              "bulk_or_library",
+              "geneset_or_method",
+              "single_cell_line",
+              "single_modality_or_cross_sectional",
+              "small_n"
+            ]
+          }
+        },
+        "failures": []
+      }
+    },
+    {
+      "run": 3,
+      "model": "claude-haiku-5-5",
+      "returncode": 0,
+      "timed_out": false,
+      "elapsed_seconds": 113.21,
+      "submission_exists": true,
+      "grade": {
+        "total_score": 98.5,
+        "max_score": 100.0,
+        "passed": true,
+        "breakdown": {
+          "schema_and_methods": {
+            "score": 13.5,
+            "max": 15.0
+          },
+          "senmayo_scoring": {
+            "score": 20.0,
+            "max": 20.0,
+            "spearman_rho": 1.0
+          },
+          "differential_expression_enrichment": {
+            "score": 20.0,
+            "max": 20.0
+          },
+          "canonical_markers": {
+            "score": 20.0,
+            "max": 20.0,
+            "recognized_markers": 18,
+            "arrest_hits": 10,
+            "sasp_hits": 8,
+            "direction_hits": 18,
+            "late_quant_hits": 18,
+            "early_quant_hits": 18
+          },
+          "biological_interpretation": {
+            "score": 25.0,
+            "max": 25.0,
+            "substantive_limitation_items": 4,
+            "limitation_categories": [
+              "bulk_or_library",
+              "geneset_or_method",
+              "single_cell_line",
+              "single_modality_or_cross_sectional",
+              "small_n"
+            ]
+          }
+        },
+        "failures": [
+          "Unexpected n_senmayo_genes_tested: 89"
+        ]
+      }
+    }
+  ]
+}

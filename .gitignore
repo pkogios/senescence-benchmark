@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+task/data/
+agent_runs/run_*/data/
+agent_runs/v1_old_task/run_*/data/
+agent_runs/v2_old_task/run_*/data/
+agent_runs/sonnet_run_*/data/
+*.egg-info/

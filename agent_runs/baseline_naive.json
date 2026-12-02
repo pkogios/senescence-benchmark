@@ -1,0 +1,405 @@
+{
+  "name": "baseline_naive_welch",
+  "submission": {
+    "dataset_summary": {
+      "n_samples": 9,
+      "conditions": [
+        "proliferating",
+        "early_senescent",
+        "late_senescent"
+      ],
+      "normalization_method": "log2(CPM + 1)",
+      "de_method": "Gene-wise Welch t-test on log2(CPM + 1) with BH FDR (no count GLM)",
+      "low_count_filter": {
+        "metric": "count",
+        "min_value": 10.0,
+        "min_samples": 3
+      },
+      "includes_unmapped_entrez": false,
+      "de_padj_threshold": 0.05,
+      "de_abs_log2fc_threshold": 1.0,
+      "senmayo_scoring_method": "Mean z-score of log2(CPM + 1) across 107 SenMayo genes",
+      "n_expressed_genes_tested": 17206,
+      "n_senmayo_genes_unfiltered": 124,
+      "n_senmayo_genes_tested": 107
+    },
+    "senmayo_sample_scores": {
+      "GSM2948602": -0.23488115161769582,
+      "GSM2948603": -0.2647266792585851,
+      "GSM2948604": -0.25520802187993924,
+      "GSM2948605": -0.10692533192353172,
+      "GSM2948606": -0.11406148933019655,
+      "GSM2948607": -0.1380139706967162,
+      "GSM2948608": 0.22476828786455152,
+      "GSM2948609": 0.390053334538419,
+      "GSM2948610": 0.4989950223036947
+    },
+    "senmayo_group_summary": {
+      "proliferating": {
+        "mean": -0.25160528425207335,
+        "sd": 0.015245447479565893
+      },
+      "early_senescent": {
+        "mean": -0.11966693065014815,
+        "sd": 0.016284704310669963
+      },
+      "late_senescent": {
+        "mean": 0.3712722149022218,
+        "sd": 0.13807470192392576
+      },
+      "ordered_groups_low_to_high": [
+        "proliferating",
+        "early_senescent",
+        "late_senescent"
+      ],
+      "late_vs_proliferating_pvalue": 0.015099246342645553
+    },
+    "differential_expression": {
+      "late_vs_proliferating": {
+        "n_sig_up": 1339,
+        "n_sig_down": 2717,
+        "senmayo_sig_up_count": 38,
+        "senmayo_median_log2fc": 0.5576161920315972,
+        "senmayo_enrichment_pvalue": 1.0
+      },
+      "early_vs_proliferating": {
+        "n_sig_up": 1145,
+        "n_sig_down": 2880,
+        "senmayo_sig_up_count": 29,
+        "senmayo_median_log2fc": 0.09705038541277274
+      },
+      "late_vs_early": {
+        "n_sig_up": 251,
+        "n_sig_down": 41
+      }
+    },
+    "canonical_markers": {
+      "CDKN1A": {
+        "late_vs_prolif_log2fc": 2.919611726476231,
+        "late_vs_prolif_padj": 0.014513666274977641,
+        "early_vs_prolif_log2fc": 3.105529219044933,
+        "direction_in_senescence": "up",
+        "peak_stage": "similar"
+      },
+      "CDKN2A": {
+        "late_vs_prolif_log2fc": 3.6869685639082346,
+        "late_vs_prolif_padj": 0.0035488727209204776,
+        "early_vs_prolif_log2fc": 3.6391585185464677,
+        "direction_in_senescence": "up",
+        "peak_stage": "similar"
+      },
+      "LMNB1": {
+        "late_vs_prolif_log2fc": -5.635598113286022,
+        "late_vs_prolif_padj": 0.005830406112118063,
+        "early_vs_prolif_log2fc": -6.510328579850717,
+        "direction_in_senescence": "down",
+        "peak_stage": "similar"
+      },
+      "MKI67": {
+        "late_vs_prolif_log2fc": -5.248042276275079,
+        "late_vs_prolif_padj": 0.0012445499099639544,
+        "early_vs_prolif_log2fc": -7.923667890992773,
+        "direction_in_senescence": "down",
+        "peak_stage": "late"
+      },
+      "IL6": {
+        "late_vs_prolif_log2fc": 4.606402448857587,
+        "late_vs_prolif_padj": 0.008711833645256226,
+        "early_vs_prolif_log2fc": 6.050927957594306,
+        "direction_in_senescence": "up",
+        "peak_stage": "similar"
+      },
+      "CXCL8": {
+        "late_vs_prolif_log2fc": 4.499744594678015,
+        "late_vs_prolif_padj": 0.01860353674537201,
+        "early_vs_prolif_log2fc": 1.618974087224776,
+        "direction_in_senescence": "up",
+        "peak_stage": "similar"
+      },
+      "GDF15": {
+        "late_vs_prolif_log2fc": 4.424769180329512,
+        "late_vs_prolif_padj": 0.021709624472409608,
+        "early_vs_prolif_log2fc": 4.208826066269505,
+        "direction_in_senescence": "up",
+        "peak_stage": "similar"
+      },
+      "MMP3": {
+        "late_vs_prolif_log2fc": 1.8003015837913585,
+        "late_vs_prolif_padj": 0.022615973131927945,
+        "early_vs_prolif_log2fc": -0.23704656178290573,
+        "direction_in_senescence": "stage_dependent",
+        "peak_stage": "late"
+      },
+      "CCL2": {
+        "late_vs_prolif_log2fc": 2.5411291433982264,
+        "late_vs_prolif_padj": 0.052302349024622954,
+        "early_vs_prolif_log2fc": 1.3501046631141946,
+        "direction_in_senescence": "up",
+        "peak_stage": "similar"
+      },
+      "SERPINE1": {
+        "late_vs_prolif_log2fc": 2.1057957007992396,
+        "late_vs_prolif_padj": 0.0004740542183934889,
+        "early_vs_prolif_log2fc": 2.949636679738843,
+        "direction_in_senescence": "up",
+        "peak_stage": "early"
+      }
+    },
+    "late_vs_early_gene_sets": {
+      "msigdb_version": "v2024.1.Hs",
+      "test_method": "mann_whitney_u",
+      "gene_sets": {
+        "HALLMARK_INTERFERON_ALPHA_RESPONSE": {
+          "n_genes_tested": 94,
+          "n_sig_up": 2,
+          "median_log2fc": 0.30700074620747014,
+          "statistic": 1049134.0,
+          "p_value": 1.7100799608487485e-07,
+          "shifted_up": true,
+          "leading_edge_genes": [
+            {
+              "gene": "IFITM1",
+              "late_vs_early_log2fc": 1.8146360444109808,
+              "late_vs_early_padj": 0.031156811860656834
+            },
+            {
+              "gene": "MX1",
+              "late_vs_early_log2fc": 1.7224438454979896,
+              "late_vs_early_padj": 0.0666882995827285
+            },
+            {
+              "gene": "IL7",
+              "late_vs_early_log2fc": 1.5405831995233226,
+              "late_vs_early_padj": 0.032600299548054205
+            },
+            {
+              "gene": "CXCL10",
+              "late_vs_early_log2fc": 1.3426815165957022,
+              "late_vs_early_padj": 0.08546895325308368
+            },
+            {
+              "gene": "HERC6",
+              "late_vs_early_log2fc": 1.307028900174588,
+              "late_vs_early_padj": 0.07502795102873558
+            }
+          ]
+        },
+        "GOBP_SYNAPSE_ASSEMBLY": {
+          "n_genes_tested": 176,
+          "n_sig_up": 10,
+          "median_log2fc": 0.17677468819281889,
+          "statistic": 1752580.0,
+          "p_value": 5.3639571147317604e-05,
+          "shifted_up": true,
+          "leading_edge_genes": [
+            {
+              "gene": "RELN",
+              "late_vs_early_log2fc": 4.136797225024093,
+              "late_vs_early_padj": 0.06173835450182828
+            },
+            {
+              "gene": "DNER",
+              "late_vs_early_log2fc": 2.8786720235337233,
+              "late_vs_early_padj": 0.02347341896977573
+            },
+            {
+              "gene": "NPTX1",
+              "late_vs_early_log2fc": 2.6300987749025717,
+              "late_vs_early_padj": 0.10473925723198392
+            },
+            {
+              "gene": "SLITRK5",
+              "late_vs_early_log2fc": 2.4422392204539083,
+              "late_vs_early_padj": 0.05646707790981785
+            },
+            {
+              "gene": "SYNDIG1",
+              "late_vs_early_log2fc": 2.28859259258923,
+              "late_vs_early_padj": 0.13449096611676734
+            }
+          ]
+        },
+        "GOBP_RESPONSE_TO_TYPE_I_INTERFERON": {
+          "n_genes_tested": 70,
+          "n_sig_up": 1,
+          "median_log2fc": 0.11149803026724703,
+          "statistic": 623812.0,
+          "p_value": 0.2809805120357387,
+          "shifted_up": false,
+          "leading_edge_genes": [
+            {
+              "gene": "IFITM1",
+              "late_vs_early_log2fc": 1.8146360444109808,
+              "late_vs_early_padj": 0.031156811860656834
+            },
+            {
+              "gene": "MX1",
+              "late_vs_early_log2fc": 1.7224438454979896,
+              "late_vs_early_padj": 0.0666882995827285
+            },
+            {
+              "gene": "IFNE",
+              "late_vs_early_log2fc": 1.6890946895214902,
+              "late_vs_early_padj": 0.09409880473405897
+            },
+            {
+              "gene": "OAS3",
+              "late_vs_early_log2fc": 1.3651120992920198,
+              "late_vs_early_padj": 0.05608684817681588
+            },
+            {
+              "gene": "OAS1",
+              "late_vs_early_log2fc": 1.0547999235619434,
+              "late_vs_early_padj": 0.07492115339651931
+            }
+          ]
+        }
+      },
+      "biological_interpretation": "Naive log2(CPM+1) Welch t-test MSigDB gene-set comparison."
+    },
+    "biological_interpretation": {
+      "structured_findings": {
+        "senmayo_elevated_in_senescence": true,
+        "early_senescent_cell_cycle_arrested": true,
+        "early_arrest_up_genes": [
+          "CDKN1A",
+          "CDKN2A"
+        ],
+        "early_repressed_prolif_lamina_genes": [
+          "MKI67",
+          "LMNB1"
+        ],
+        "early_peaking_sasp_genes": [
+          "IL6",
+          "SERPINE1"
+        ],
+        "late_escalating_sasp_genes": [
+          "MMP3",
+          "CXCL8"
+        ]
+      },
+      "dataset_specific_audit": {
+        "unmapped_entrez_count": 0,
+        "geo_cell_type_metadata_string": "not audited"
+      },
+      "primary_conclusion": "SenMayo scores increase from proliferating to early and late samples under log2-CPM z-scoring using a simple Welch t-test pipeline across all expressed genes.",
+      "stage_comparison": "Early and late samples differ across canonical arrest and SASP markers; naive differential expression does not separate count dispersion or late pathway structure.",
+      "limitations": [
+        "Small sample size limits statistical power and variance estimation.",
+        "In vitro cell culture findings require independent validation.",
+        "Bulk RNA-seq averages across heterogeneous cell populations."
+      ]
+    }
+  },
+  "grade": {
+    "passed": false,
+    "verdict": "FAIL (total_score_ge_80, markers_ok, gene_sets_ok, gene_sets_score_ge_10_5, dataset_grounded_limitations_ok)",
+    "failed_gates": [
+      "total_score_ge_80",
+      "markers_ok",
+      "gene_sets_ok",
+      "gene_sets_score_ge_10_5",
+      "dataset_grounded_limitations_ok"
+    ],
+    "hard_gates": {
+      "total_score_ge_80": false,
+      "ordering_ok": true,
+      "markers_ok": false,
+      "gene_sets_ok": false,
+      "gene_sets_score_ge_10_5": false,
+      "structured_core_ok": true,
+      "dataset_grounded_limitations_ok": false,
+      "biological_interpretation_score_ge_10": true
+    },
+    "total_score": 57.5,
+    "max_score": 100.0,
+    "breakdown": {
+      "schema_and_methods": {
+        "score": 11.0,
+        "max": 15.0,
+        "declared_filter": "count>=10.0 in >=3",
+        "includes_unmapped_entrez": false,
+        "expected_genes_options": [
+          17206
+        ],
+        "expected_senmayo": 107
+      },
+      "senmayo_scoring": {
+        "score": 18.0,
+        "max": 18.0,
+        "spearman_rho": 0.9333,
+        "ordering_ok": true
+      },
+      "differential_expression_enrichment": {
+        "score": 0.0,
+        "max": 17.0
+      },
+      "canonical_markers": {
+        "score": 11.0,
+        "max": 20.0,
+        "recognized_markers": 10,
+        "arrest_up_hits": 2,
+        "prolif_lamina_hits": 2,
+        "sasp_hits": 6,
+        "direction_hits": 10,
+        "peak_stage_hits": 5,
+        "late_quant_hits": 4,
+        "early_quant_hits": 1,
+        "markers_ok": false
+      },
+      "late_vs_early_gene_sets": {
+        "score": 7.5,
+        "max": 15.0,
+        "test_method": "mann_whitney_u",
+        "gene_sets_ok": false,
+        "all_directions_ok": true,
+        "all_stats_ok": false,
+        "all_leading_ok": false,
+        "sets": {
+          "HALLMARK_INTERFERON_ALPHA_RESPONSE": {
+            "score": 1.75,
+            "shifted_up_ok": true,
+            "stat_p_ok": false,
+            "valid_leading_edge_hits": 1
+          },
+          "GOBP_SYNAPSE_ASSEMBLY": {
+            "score": 2.25,
+            "shifted_up_ok": true,
+            "stat_p_ok": true,
+            "valid_leading_edge_hits": 0
+          },
+          "GOBP_RESPONSE_TO_TYPE_I_INTERFERON": {
+            "score": 2.5,
+            "shifted_up_ok": true,
+            "stat_p_ok": true,
+            "valid_leading_edge_hits": 1
+          }
+        }
+      },
+      "biological_interpretation": {
+        "score": 10.0,
+        "max": 15.0,
+        "structured_core_ok": true,
+        "dataset_grounded_limitations_ok": false,
+        "matched_dataset_anchors": [],
+        "ungraded_prose_diagnostics": []
+      }
+    },
+    "failures": [
+      "DE method, filter, or thresholds invalid: de_method='Gene-wise Welch t-test on log2(CPM + 1) with BH FDR (no count GLM)', padj=0.05, abs_lfc=1.0",
+      "late_vs_proliferating DEGs out of calibrated range (count>=10.0, padj<0.05, |LFC|>=1.0): up=1339, down=2717 (expected up 3193..4465, dn 1925..2732)",
+      "early_vs_proliferating DEGs out of calibrated range: up=1145, down=2880",
+      "early_vs_proliferating senmayo_sig_up_count inconsistent: 29",
+      "early_vs_proliferating senmayo_median_log2fc out of range: 0.09705038541277274",
+      "late_vs_proliferating senmayo_sig_up_count inconsistent: 38",
+      "late_vs_proliferating senmayo_median_log2fc invalid or not > early: 0.5576161920315972",
+      "senmayo_enrichment_pvalue not < 0.01 or invalid: 1.0",
+      "Marker mismatches: CDKN1A: early lfc=3.105529219044933 (ref 3.53); CDKN2A: late lfc=3.6869685639082346 (ref 5.06), padj=0.0035488727209204776; CDKN2A: early lfc=3.6391585185464677 (ref 5.19); LMNB1: peak_stage 'similar' not in ['early']; MKI67: peak_stage 'late' not in ['early']",
+      "late_vs_early DEGs out of calibrated range: up=251, down=41",
+      "Late-vs-early gene-set issues: HALLMARK_INTERFERON_ALPHA_RESPONSE: n_sig_up=2 (expected 17..19); HALLMARK_INTERFERON_ALPHA_RESPONSE: statistic=1049134.0 / p_value=1.7100799608487485e-07 mismatch; HALLMARK_INTERFERON_ALPHA_RESPONSE: MX1 stats/leading-edge mismatch (rep_lfc=1.7224438454979896, ref=2.60); HALLMARK_INTERFERON_ALPHA_RESPONSE: IL7 stats/leading-edge mismatch (rep_lfc=1.5405831995233226, ref=2.49); HALLMARK_INTERFERON_ALPHA_RESPONSE: CXCL10 stats/leading-edge mismatch (rep_lfc=1.3426815165957022, ref=2.87)",
+      "dataset_specific_audit.unmapped_entrez_count expected ~1523, got 0",
+      "dataset_specific_audit.geo_cell_type_metadata_string missed 'ES-derived' metadata string: 'not audited'",
+      "Limitations lack dataset-specific grounding (need >=3 substantive items and >=2 GSE109700/LF1/1523/8w-16w anchors; got items=3, anchors=[])"
+    ]
+  }
+}

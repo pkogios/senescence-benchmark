@@ -1,0 +1,119 @@
+{
+  "name": "run_1",
+  "run": 1,
+  "model": "claude-haiku-5-5",
+  "returncode": 0,
+  "timed_out": false,
+  "rate_limited": false,
+  "elapsed_seconds": 191.11,
+  "submission_exists": true,
+  "isolation": {
+    "isolation_verified": true,
+    "n_tool_calls": 12,
+    "tool_names": [
+      "Edit",
+      "Glob",
+      "PowerShell",
+      "Read",
+      "Write"
+    ],
+    "violations": []
+  },
+  "grade": {
+    "passed": true,
+    "verdict": "PASS",
+    "failed_gates": [],
+    "hard_gates": {
+      "total_score_ge_80": true,
+      "ordering_ok": true,
+      "markers_ok": true,
+      "gene_sets_ok": true,
+      "gene_sets_score_ge_10_5": true,
+      "structured_core_ok": true,
+      "dataset_grounded_limitations_ok": true,
+      "biological_interpretation_score_ge_10": true
+    },
+    "total_score": 99.82,
+    "max_score": 100.0,
+    "breakdown": {
+      "schema_and_methods": {
+        "score": 15.0,
+        "max": 15.0,
+        "declared_filter": "count>=10.0 in >=3",
+        "includes_unmapped_entrez": false,
+        "expected_genes_options": [
+          17206
+        ],
+        "expected_senmayo": 107
+      },
+      "senmayo_scoring": {
+        "score": 18.0,
+        "max": 18.0,
+        "spearman_rho": 1.0,
+        "ordering_ok": true
+      },
+      "differential_expression_enrichment": {
+        "score": 17.0,
+        "max": 17.0
+      },
+      "canonical_markers": {
+        "score": 19.82,
+        "max": 20.0,
+        "recognized_markers": 17,
+        "arrest_up_hits": 3,
+        "prolif_lamina_hits": 4,
+        "sasp_hits": 10,
+        "direction_hits": 17,
+        "peak_stage_hits": 16,
+        "late_quant_hits": 17,
+        "early_quant_hits": 17,
+        "markers_ok": true
+      },
+      "late_vs_early_gene_sets": {
+        "score": 15.0,
+        "max": 15.0,
+        "test_method": "mann_whitney_u",
+        "gene_sets_ok": true,
+        "all_directions_ok": true,
+        "all_stats_ok": true,
+        "all_leading_ok": true,
+        "sets": {
+          "HALLMARK_INTERFERON_ALPHA_RESPONSE": {
+            "score": 4.0,
+            "shifted_up_ok": true,
+            "stat_p_ok": true,
+            "valid_leading_edge_hits": 5
+          },
+          "GOBP_SYNAPSE_ASSEMBLY": {
+            "score": 4.0,
+            "shifted_up_ok": true,
+            "stat_p_ok": true,
+            "valid_leading_edge_hits": 5
+          },
+          "GOBP_RESPONSE_TO_TYPE_I_INTERFERON": {
+            "score": 4.0,
+            "shifted_up_ok": true,
+            "stat_p_ok": true,
+            "valid_leading_edge_hits": 5
+          }
+        }
+      },
+      "biological_interpretation": {
+        "score": 15.0,
+        "max": 15.0,
+        "structured_core_ok": true,
+        "dataset_grounded_limitations_ok": true,
+        "matched_dataset_anchors": [
+          "senmayo_counts",
+          "stage_weeks",
+          "unmapped_1523",
+          "zero_sum_or_cooks"
+        ],
+        "ungraded_prose_diagnostics": []
+      }
+    },
+    "failures": [
+      "Marker mismatches: MMP1: peak_stage 'early' not in ['late']"
+    ]
+  }
+}

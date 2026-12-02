@@ -1,0 +1,47 @@
+{
+  "run": 2,
+  "model": "claude-haiku-5-5",
+  "returncode": 0,
+  "timed_out": false,
+  "elapsed_seconds": 194.56,
+  "submission_exists": true,
+  "grade": {
+    "total_score": 100.0,
+    "max_score": 100.0,
+    "passed": true,
+    "breakdown": {
+      "schema_and_methods": {
+        "score": 15.0,
+        "max": 15.0,
+        "notes": []
+      },
+      "senmayo_scoring": {
+        "score": 25.0,
+        "max": 25.0,
+        "spearman_rho": 1.0
+      },
+      "differential_expression_enrichment": {
+        "score": 20.0,
+        "max": 20.0
+      },
+      "canonical_markers": {
+        "score": 25.0,
+        "max": 25.0,
+        "direction_hits": 10,
+        "quant_hits": 10
+      },
+      "biological_interpretation": {
+        "score": 15.0,
+        "max": 15.0,
+        "limitation_categories": [
+          "small_n",
+          "single_cell_line",
+          "single_modality",
+          "bulk_or_library",
+          "geneset_or_method"
+        ]
+      }
+    },
+    "failures": []
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "n_raw_entrez": 28395,
+  "unmapped_entrez_count": 1523,
+  "n_mapped_symbols": 26872,
+  "n_expressed": 17206,
+  "tested_universe_le": 17206,
+  "fisher_senmayo_or": 3.976236220472441,
+  "fisher_table": [
+    57,
+    50,
+    3810,
+    13289
+  ],
+  "marker_detail": {
+    "CDKN1A": {
+      "lp_l": 3.2561169959331995,
+      "lp_p": 2.558499740455363e-62,
+      "ep_l": 3.5455556074579713,
+      "ep_p": 9.067438537287404e-74,
+      "peak": "similar",
+      "direction": "up"
+    },
+    "CDKN2A": {
+      "lp_l": 5.079131718253088,
+      "lp_p": 1.5696678855897026e-93,
+      "ep_l": 5.213983818534028,
+      "ep_p": 1.0361230381357407e-98,
+      "peak": "similar",
+      "direction": "up"
+    },
+    "CDKN2B": {
+      "lp_l": 5.369502249269684,
+      "lp_p": 1.453251495889481e-122,
+      "ep_l": 6.254868580603953,
+      "ep_p": 1.430087638458583e-166,
+      "peak": "early",
+      "direction": "up"
+    },
+    "TP53": {
+      "lp_l": -0.19537924056628675,
+      "lp_p": 0.12954232971549004,
+      "ep_l": 1.0691357201765663,
+      "ep_p": 1.5992250202073135e-19,
+      "peak": "early",
+      "direction": "stage_dependent"
+    },
+    "MKI67": {
+      "lp_l": -5.088367477040688,
+      "lp_p": 2.7225116102527406e-261,
+      "ep_l": -8.834886602132249,
+      "ep_p": 0.0,
+      "peak": "early",
+      "direction": "down"
+    },
+    "TOP2A": {
+      "lp_l": -4.888852310080476,
+      "lp_p": 8.837715033585342e-248,
+      "ep_l": -7.715424947319771,
+      "ep_p": 0.0,
+      "peak": "early",
+      "direction": "down"
+    },
+    "LMNB1": {
+      "lp_l": -5.68873589530545,
+      "lp_p": 9.114393134271251e-201,
+      "ep_l": -6.886158934476535,
+      "ep_p": 2.1298139735897517e-274,
+      "peak": "early",
+      "direction": "down"
+    },
+    "IL6": {
+      "lp_l": 5.452830686109017,
+      "lp_p": 1.973993993064155e-166,
+      "ep_l": 7.007286758657388,
+      "ep_p": 4.260263820919111e-275,
+      "peak": "early",
+      "direction": "up"
+    },
+    "IL1A": {
+      "lp_l": 7.138662905337191,
+      "lp_p": 6.080832112574592e-155,
+      "ep_l": 6.524287325876173,
+      "ep_p": 1.355712078374823e-129,
+      "peak": "late",
+      "direction": "up"
+    },
+    "IL1B": {
+      "lp_l": 6.939172902980644,
+      "lp_p": 7.438006764465691e-53,
+      "ep_l": 4.724707886838323,
+      "ep_p": 4.547732779883547e-25,
+      "peak": "late",
+      "direction": "up"
+    },
+    "CXCL8": {
+      "lp_l": 5.179557925297168,
+      "lp_p": 5.256749670789395e-26,
+      "ep_l": 2.269893435774903,
+      "ep_p": 6.873240047378397e-06,
+      "peak": "late",
+      "direction": "up"
+    },
+    "MMP1": {
+      "lp_l": 1.7357235039096748,
+      "lp_p": 3.5495388501931666e-16,
+      "ep_l": -2.138463745851529,
+      "ep_p": 1.0614726567530029e-23,
+      "peak": "early",
+      "direction": "stage_dependent"
+    },
+    "MMP3": {
+      "lp_l": 3.9921446212841247,
+      "lp_p": 2.727556380424864e-25,
+      "ep_l": -1.4107385642690706,
+      "ep_p": 0.005721040359877174,
+      "peak": "late",
+      "direction": "stage_dependent"
+    },
+    "SERPINE1": {
+      "lp_l": 2.3993855202779204,
+      "lp_p": 2.4178015497765577e-134,
+      "ep_l": 3.3706187745445035,
+      "ep_p": 1.2974792365797563e-264,
+      "peak": "early",
+      "direction": "up"
+    },
+    "GDF15": {
+      "lp_l": 5.69031975229829,
+      "lp_p": 2.4085895089548588e-32,
+      "ep_l": 5.593697003971298,
+      "ep_p": 2.6453070100743028e-31,
+      "peak": "similar",
+      "direction": "up"
+    },
+    "IGFBP3": {
+      "lp_l": 3.2591242662962743,
+      "lp_p": 1.015339241662917e-97,
+      "ep_l": 3.190113116646034,
+      "ep_p": 9.628780043006512e-94,
+      "peak": "similar",
+      "direction": "up"
+    },
+    "CCL2": {
+      "lp_l": 3.057985235764538,
+      "lp_p": 2.8113027920353216e-26,
+      "ep_l": 1.8354403881692274,
+      "ep_p": 3.531350106706126e-10,
+      "peak": "late",
+      "direction": "up"
+    }
+  },
+  "gs_out": {
+    "HALLMARK_INTERFERON_ALPHA_RESPONSE": {
+      "n_genes_tested": 94,
+      "n_sig_up": 19,
+      "median_log2fc": 0.23298505825060079,
+      "statistic": 979277.0,
+      "p_value": 0.0001341535433382034,
+      "shifted_up": true,
+      "leading_edge_genes": [
+        {
+          "gene": "BST2",
+          "late_vs_early_log2fc": 4.9067974871787605,
+          "late_vs_early_padj": 5.6403069333306805e-05
+        },
+        {
+          "gene": "CMPK2",
+          "late_vs_early_log2fc": 4.237722820615548,
+          "late_vs_early_padj": 0.0008474291112516153
+        },
+        {
+          "gene": "OAS1",
+          "late_vs_early_log2fc": 3.7175519792799,
+          "late_vs_early_padj": 3.2772608761619834e-09
+        },
+        {
+          "gene": "IFI44L",
+          "late_vs_early_log2fc": 3.668077298104489,
+          "late_vs_early_padj": 6.949049918844339e-06
+        },
+        {
+          "gene": "OASL",
+          "late_vs_early_log2fc": 3.3123448546204424,
+          "late_vs_early_padj": 5.4083146812814595e-05
+        }
+      ]
+    },
+    "GOBP_SYNAPSE_ASSEMBLY": {
+      "n_genes_tested": 176,
+      "n_sig_up": 55,
+      "median_log2fc": 0.22490354412779667,
+      "statistic": 1764904.0,
+      "p_value": 2.4379634369152496e-05,
+      "shifted_up": true,
+      "leading_edge_genes": [
+        {
+          "gene": "GABRA2",
+          "late_vs_early_log2fc": 8.458250989623563,
+          "late_vs_early_padj": 9.071774448640196e-08
+        },
+        {
+          "gene": "ADD2",
+          "late_vs_early_log2fc": 8.088156584447942,
+          "late_vs_early_padj": 2.2383774717490055e-12
+        },
+        {
+          "gene": "DNER",
+          "late_vs_early_log2fc": 5.75889022674394,
+          "late_vs_early_padj": 1.7201391822674905e-16
+        },
+        {
+          "gene": "SYNDIG1",
+          "late_vs_early_log2fc": 5.478866732372113,
+          "late_vs_early_padj": 2.5077942745366266e-27
+        },
+        {
+          "gene": "RELN",
+          "late_vs_early_log2fc": 5.045650519075731,
+          "late_vs_early_padj": 8.434833756963353e-71
+        }
+      ]
+    },
+    "GOBP_RESPONSE_TO_TYPE_I_INTERFERON": {
+      "n_genes_tested": 70,
+      "n_sig_up": 11,
+      "median_log2fc": -0.006315277339207946,
+      "statistic": 590891.0,
+      "p_value": 0.5846726265988756,
+      "shifted_up": false,
+      "leading_edge_genes": [
+        {
+          "gene": "OAS2",
+          "late_vs_early_log2fc": 5.925155314749396,
+          "late_vs_early_padj": 2.638036406046631e-11
+        },
+        {
+          "gene": "OAS1",
+          "late_vs_early_log2fc": 3.7175519792799,
+          "late_vs_early_padj": 3.2772608761619834e-09
+        },
+        {
+          "gene": "IFNE",
+          "late_vs_early_log2fc": 3.2155641459178073,
+          "late_vs_early_padj": 4.544973072435103e-19
+        },
+        {
+          "gene": "MMP12",
+          "late_vs_early_log2fc": 3.21215947123224,
+          "late_vs_early_padj": 6.754631249876976e-05
+        },
+        {
+          "gene": "IFNA1",
+          "late_vs_early_log2fc": 2.674802925248011,
+          "late_vs_early_padj": 9.876490511648783e-08
+        }
+      ]
+    }
+  },
+  "senmayo_score": {
+    "GSM2948602": -0.33552382546297255,
+    "GSM2948603": -0.44138084399662075,
+    "GSM2948604": -0.4731726365506656,
+    "GSM2948605": 0.010110730744235876,
+    "GSM2948606": 0.03589324061632868,
+    "GSM2948607": 0.022177365353070477,
+    "GSM2948608": 0.30779043255114746,
+    "GSM2948609": 0.4233683904645699,
+    "GSM2948610": 0.4507371462809068
+  },
+  "group_summary": {
+    "proliferating": {
+      "mean": -0.416692435336753,
+      "sd": 0.0720689734912419
+    },
+    "early_senescent": {
+      "mean": 0.022727112237878346,
+      "sd": 0.0129000434128788
+    },
+    "late_senescent": {
+      "mean": 0.3939653230988747,
+      "sd": 0.07587388232730778
+    }
+  }
+}

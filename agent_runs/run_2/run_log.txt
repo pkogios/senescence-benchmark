@@ -1,0 +1,53 @@
+raw entrez rows: 28395 unmapped: 1523
+expressed genes tested: 17206
+NaN padj: 2 NaN lfc: 0
+NaN padj: 2 NaN lfc: 0
+NaN padj: 2 NaN lfc: 0
+DE universe: 17204
+SenMayo listed: 124 mapped: 124 tested: 107
+SenMayo not in tested universe: ['CCL1', 'CCL13', 'CCL16', 'CCL24', 'CCL4', 'CCL8', 'CST4', 'CXCR2', 'IL10', 'IL13', 'IL2', 'MIF', 'MMP13', 'MMP9', 'PECAM1', 'SERPINB4', 'TNF']
+HALLMARK_INTERFERON_ALPHA_RESPONSE members in universe: 94 in-set: 94 members list size: 97
+GOBP_SYNAPSE_ASSEMBLY members in universe: 176 in-set: 176 members list size: 216
+GOBP_RESPONSE_TO_TYPE_I_INTERFERON members in universe: 70 in-set: 70 members list size: 90
+wrote submission.json
+{
+ "senmayo_group_summary": {
+  "proliferating": {
+   "mean": -0.4166924353367538,
+   "sd": 0.07206897349124318
+  },
+  "early_senescent": {
+   "mean": 0.022727112237878693,
+   "sd": 0.012900043412877954
+  },
+  "late_senescent": {
+   "mean": 0.3939653230988746,
+   "sd": 0.07587388232730458
+  },
+  "ordered_groups_low_to_high": [
+   "proliferating",
+   "early_senescent",
+   "late_senescent"
+  ],
+  "late_vs_proliferating_pvalue": 0.00018136597364129238
+ },
+ "differential_expression": {
+  "late_vs_proliferating": {
+   "n_sig_up": 3866,
+   "n_sig_down": 2359,
+   "senmayo_sig_up_count": 57,
+   "senmayo_median_log2fc": 1.2993965877543672,
+   "senmayo_enrichment_pvalue": 3.6217535582546967e-12
+  },
+  "early_vs_proliferating": {
+   "n_sig_up": 3213,
+   "n_sig_down": 2756,
+   "senmayo_sig_up_count": 47,
+   "senmayo_median_log2fc": 0.7310904313745167
+  },
+  "late_vs_early": {
+   "n_sig_up": 2255,
+   "n_sig_down": 496
+  }
+ }
+}
